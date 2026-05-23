@@ -1,0 +1,43 @@
+{
+  "name": "@repo/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbo --port 3000",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "preview": "node scripts/cf.mjs preview",
+    "deploy": "node scripts/cf.mjs deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "lint": "biome check .",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opennextjs/cloudflare": "^1.19.11",
+    "@repo/auth": "workspace:*",
+    "@repo/db": "workspace:*",
+    "@types/node": "^24.10.9",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "better-auth": "^1.4.18",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^16.4.5",
+    "lucide-react": "^0.503.0",
+    "next": "^16.2.6",
+    "pg-cloudflare": "^1.4.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260519.1",
+    "@repo/typescript-config": "workspace:*",
+    "@tailwindcss/postcss": "^4.1.18",
+    "postcss": "^8.5.4",
+    "wrangler": "^4.93.0"
+  }
+}

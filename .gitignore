@@ -1,0 +1,32 @@
+# dependencies
+node_modules
+.pnpm-store/
+
+# turborepo
+.turbo
+
+# next.js
+.next
+next-env.d.ts
+.output
+dist
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+
+# local env
+.env*.local
+
+# cloudflare / opennext
+.open-next
+.wrangler
+.dev.vars
+
+# typescript
+*.tsbuildinfo
+
+.env

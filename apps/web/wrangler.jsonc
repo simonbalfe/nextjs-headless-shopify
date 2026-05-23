@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nextjs-dashboard-boilerplate",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-05-15",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  // Hyperdrive sits in front of Postgres. Create with:
+  //   wrangler hyperdrive create nextjs-dashboard-db --connection-string="$DATABASE_URL"
+  // then paste the returned id below.
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "REPLACE_WITH_HYPERDRIVE_ID"
+    }
+  ]
+  // Set runtime secrets with: pnpm wrangler secret bulk ../../.env
+  // (DATABASE_URL, BETTER_AUTH_SECRET, NEXT_PUBLIC_APP_URL)
+}
